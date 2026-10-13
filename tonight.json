@@ -1,27 +1,13 @@
 {
-  "changed_files": [
-    "crates/nubo-core/src/address_bus/cartridge.rs",
-    "crates/nubo-core/src/address_bus/constants.rs",
-    "crates/nubo-core/src/address_bus/mbc3.rs",
-    "crates/nubo-core/src/address_bus/write_timing.rs",
-    "crates/nubo-core/src/gpu.rs",
-    "crates/nubo-core/src/gpu/pipeline.rs",
-    "frontends/test_rom_runner/src/suites.rs",
-    "xtask/src/compare_emulators.rs",
-    "xtask/src/compare_emulators/build.rs",
-    "xtask/src/main.rs"
-  ],
-  "changes_since": "e3a51699b4beb26bcf8abb4648e9eba4be88d748",
-  "commit": "faceaba83d487ab5f1e319cda8c47d29dd813fdd",
+  "changed_files": [],
+  "changes_since": null,
+  "commit": "e3a51699b4beb26bcf8abb4648e9eba4be88d748",
   "date": "2026-10-13",
   "part": {
     "files": [
-      "crates/nubo-core/src/address_bus/bank_utils.rs",
-      "crates/nubo-core/src/address_bus/boot_rom.rs",
-      "crates/nubo-core/src/address_bus/bulk_cycles.rs",
-      "crates/nubo-core/src/address_bus/cartridge.rs"
+      "crates/nubo-core/src/address_bus.rs"
     ],
-    "lines": 1178,
-    "name": "crates/nubo-core/src/address_bus/bank_utils + crates/nubo-core/src/address_bus/boot_rom + crates/nubo-core/src/address_bus/bulk_cycles + crates/nubo-core/src/address_bus/cartridge"
+    "lines": 1179,
+    "name": "crates/nubo-core/src/address_bus.rs"
   }
 }
