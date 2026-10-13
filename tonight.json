@@ -1,0 +1,13 @@
+{
+  "changed_files": [],
+  "changes_since": null,
+  "commit": "e3a51699b4beb26bcf8abb4648e9eba4be88d748",
+  "date": "2026-10-13",
+  "part": {
+    "files": [
+      "crates/nubo-core/src/address_bus.rs"
+    ],
+    "lines": 1179,
+    "name": "crates/nubo-core/src/address_bus.rs"
+  }
+}
