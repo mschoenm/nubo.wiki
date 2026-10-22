@@ -1,12 +1,12 @@
 # Nightly metrics
 
-Latest night: 2026-10-21 at commit `13b20a6`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
+Latest night: 2026-10-22 at commit `c0c507e`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
-- Test job `advisories`: failure
+None against the 14-night medians.
 
 ## Latest night
 
@@ -24,27 +24,27 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 173,099,664 | 173,484,241 | 173,484,241 | 173,484,241 |
-| instructions_per_emulated_second.geometrix-dmg | 154,175,211 | 154,614,869 | 154,614,869 | 154,614,869 |
-| instructions_per_emulated_second.tobudx-cgb | 138,117,465 | 138,522,131 | 138,522,131 | 138,522,131 |
-| instructions_per_emulated_second.tobudx-dmg | 92,807,202 | 93,328,762 | 93,328,762 | 93,328,762 |
-| instructions_per_emulated_second.ucity-cgb | 145,591,790 | 145,936,072 | 145,936,072 | 145,936,072 |
-| instructions_per_emulated_second.ucity-dmg | 78,081,392 | 78,459,446 | 78,459,446 | 78,459,446 |
+| instructions_per_emulated_second.geometrix-cgb | 173,099,691 | 173,484,224 | 173,484,224 | 173,484,224 |
+| instructions_per_emulated_second.geometrix-dmg | 154,175,232 | 154,614,844 | 154,614,844 | 154,614,844 |
+| instructions_per_emulated_second.tobudx-cgb | 138,117,471 | 138,522,109 | 138,522,109 | 138,522,109 |
+| instructions_per_emulated_second.tobudx-dmg | 92,807,229 | 93,328,738 | 93,328,738 | 93,328,738 |
+| instructions_per_emulated_second.ucity-cgb | 145,591,792 | 145,936,053 | 145,936,053 | 145,936,053 |
+| instructions_per_emulated_second.ucity-dmg | 78,081,411 | 78,459,435 | 78,459,435 | 78,459,435 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,977,632 | 40,016,264 | 40,016,264 | 40,016,264 |
-| size_bytes.wasm | 10,484,013 | 10,459,857 | 10,459,857 | 10,459,857 |
-| speed.geometrix-cgb | 131.2 | 69.4 | 69.4 | 69.4 |
-| speed.geometrix-dmg | 110 | 53.2 | 53.2 | 53.2 |
-| speed.tobudx-cgb | 196 | 96.9 | 96.9 | 96.9 |
-| speed.tobudx-dmg | 212.8 | 106.5 | 106.5 | 106.5 |
-| speed.ucity-cgb | 226.5 | 111.1 | 111.1 | 111.1 |
-| speed.ucity-dmg | 388.5 | 184.5 | 184.5 | 184.5 |
+| size_bytes.desktop | 35,563,384 | 37,996,948 | 37,996,948 | 37,996,948 |
+| size_bytes.wasm | 9,774,603 | 10,471,935 | 10,471,935 | 10,471,935 |
+| speed.geometrix-cgb | 126.3 | 70.55 | 70.55 | 70.55 |
+| speed.geometrix-dmg | 100 | 54.5 | 54.5 | 54.5 |
+| speed.tobudx-cgb | 182.2 | 100.45 | 100.45 | 100.45 |
+| speed.tobudx-dmg | 167.3 | 109.4 | 109.4 | 109.4 |
+| speed.ucity-cgb | 205.6 | 114.95 | 114.95 | 114.95 |
+| speed.ucity-dmg | 348.6 | 195.55 | 195.55 | 195.55 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
-| advisories | failure | | | |
+| advisories | success | | | |
 | ci | success | | | |
 | eager | success | | | |
 | flatpak | success | | | |
@@ -60,6 +60,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 | Date | Commit | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-22 | `c0c507e` | passed | 6,793 | 261 | 167.3 | 182.2 | 92,807,229 | 86.2 | 9,774,603 |
 | 2026-10-21 | `13b20a6` | 1 failed | 6,793 | 261 | 212.8 | 196 | 92,807,202 | 86.2 | 10,484,013 |
 | 2026-10-20 | `60bcea9` | passed | 6,793 | 261 | 112.3 | 104 | 92,807,220 | 86.2 | 10,484,064 |
 | 2026-10-18 | `f7c8aab` | passed | 6,793 | 261 | 208 | 191.4 | 93,328,713 | 86.2 | 10,459,857 |

@@ -1,21 +1,54 @@
 {
   "changed_files": [
-    "crates/nubo-core/src/address_bus/tests.rs",
-    "crates/nubo-core/src/gpu/access.rs",
-    "crates/nubo-core/src/gpu/constants.rs",
-    "crates/nubo-core/src/gpu/oam_bug.rs",
-    "crates/nubo-core/src/gpu/palettes.rs",
-    "crates/nubo-core/src/gpu/tests.rs"
+    "crates/nubo-core/src/gpu/stat.rs",
+    "crates/nubo-frontend/src/desktop_font.rs",
+    "crates/nubo-frontend/src/desktop_font/tests.rs",
+    "crates/nubo-frontend/src/lib.rs",
+    "crates/nubo-frontend/src/library.rs",
+    "crates/nubo-frontend/src/library/scan.rs",
+    "crates/nubo-frontend/src/library/tests.rs",
+    "crates/nubo-frontend/src/model.rs",
+    "crates/nubo-frontend/src/settings.rs",
+    "crates/nubo-frontend/src/settings/tests.rs",
+    "crates/nubo-frontend/src/updates.rs",
+    "crates/nubo-frontend/src/updates/tests.rs",
+    "frontends/nubo/src/app.rs",
+    "frontends/nubo/src/app/dialogs.rs",
+    "frontends/nubo/src/app/dialogs/tests.rs",
+    "frontends/nubo/src/app/library_screen.rs",
+    "frontends/nubo/src/app/playing.rs",
+    "frontends/nubo/src/app/settings_window.rs",
+    "frontends/nubo/src/app/tests.rs",
+    "frontends/nubo/src/dialog.rs",
+    "frontends/nubo/src/main.rs",
+    "frontends/nubo/src/ui/theme.rs",
+    "frontends/nubo/src/views/dialog.rs",
+    "frontends/nubo/src/views/library.rs",
+    "frontends/nubo/src/views/settings.rs",
+    "xtask/src/download_page.rs",
+    "xtask/src/main.rs",
+    "xtask/src/release.rs",
+    "xtask/src/screenshots.rs",
+    "xtask/src/screenshots/gnome.rs"
   ],
-  "changes_since": "60bcea98aa79de347bbf32388f036100d5870d89",
-  "commit": "13b20a6208466144c240dab56ba441d2520801fa",
-  "date": "2026-10-21",
+  "changes_since": "13b20a6208466144c240dab56ba441d2520801fa",
+  "commit": "c0c507ea4fc28a4f2e01291fec80ec31c9b0bfa5",
+  "date": "2026-10-22",
   "part": {
     "files": [
-      "crates/nubo-core/src/gpu/stat.rs",
-      "crates/nubo-core/src/gpu/steady.rs"
+      "crates/nubo-frontend/src/library/box_art.rs",
+      "crates/nubo-frontend/src/library/box_art/download.rs",
+      "crates/nubo-frontend/src/library/box_art/fetch.rs",
+      "crates/nubo-frontend/src/library/box_art/names.rs",
+      "crates/nubo-frontend/src/library/box_art/names/tests.rs",
+      "crates/nubo-frontend/src/library/box_art/unavailable.rs",
+      "crates/nubo-frontend/src/library/browser_store.rs",
+      "crates/nubo-frontend/src/library/browser_store/tests.rs",
+      "crates/nubo-frontend/src/library/file_store.rs",
+      "crates/nubo-frontend/src/library/jobs.rs",
+      "crates/nubo-frontend/src/library/no_store.rs"
     ],
-    "lines": 824,
-    "name": "crates/nubo-core/src/gpu/stat + crates/nubo-core/src/gpu/steady"
+    "lines": 1139,
+    "name": "crates/nubo-frontend/src/library/box_art + crates/nubo-frontend/src/library/browser_store + crates/nubo-frontend/src/library/file_store + crates/nubo-frontend/src/library/jobs + crates/nubo-frontend/src/library/no_store"
   }
 }
