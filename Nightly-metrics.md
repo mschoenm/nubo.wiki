@@ -1,12 +1,12 @@
 # Nightly metrics
 
-Latest night: 2026-10-23 at commit `5c61ac1`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
+Latest night: 2026-10-24 at commit `c9a0929`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
-- Test job `libretro`: cancelled
+None against the 14-night medians.
 
 ## Latest night
 
@@ -24,31 +24,31 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 173,099,690 | 173,484,207 | 173,484,207 | 173,484,207 |
-| instructions_per_emulated_second.geometrix-dmg | 154,175,244 | 154,614,818 | 154,614,818 | 154,614,818 |
-| instructions_per_emulated_second.tobudx-cgb | 138,117,479 | 138,522,086 | 138,522,086 | 138,522,086 |
-| instructions_per_emulated_second.tobudx-dmg | 92,807,216 | 93,328,713 | 93,328,713 | 93,328,713 |
-| instructions_per_emulated_second.ucity-cgb | 145,591,804 | 145,936,033 | 145,936,033 | 145,936,033 |
-| instructions_per_emulated_second.ucity-dmg | 78,081,434 | 78,459,424 | 78,459,424 | 78,459,424 |
+| instructions_per_emulated_second.geometrix-cgb | 173,073,293 | 173,384,056 | 173,384,056 | 173,384,056 |
+| instructions_per_emulated_second.geometrix-dmg | 154,148,544 | 154,504,961 | 154,504,961 | 154,504,961 |
+| instructions_per_emulated_second.tobudx-cgb | 138,107,705 | 138,406,411 | 138,406,411 | 138,406,411 |
+| instructions_per_emulated_second.tobudx-dmg | 92,797,684 | 93,153,089 | 93,153,089 | 93,153,089 |
+| instructions_per_emulated_second.ucity-cgb | 145,561,750 | 145,857,402 | 145,857,402 | 145,857,402 |
+| instructions_per_emulated_second.ucity-dmg | 78,053,586 | 78,359,234 | 78,359,234 | 78,359,234 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,570,432 | 35,977,632 | 35,977,632 | 35,977,632 |
-| size_bytes.wasm | 9,764,002 | 10,459,857 | 10,459,857 | 10,459,857 |
-| speed.geometrix-cgb | 67.7 | 71.7 | 71.7 | 71.7 |
-| speed.geometrix-dmg | 52 | 55.8 | 55.8 | 55.8 |
-| speed.tobudx-cgb | 95.2 | 104 | 104 | 104 |
-| speed.tobudx-dmg | 106.6 | 112.3 | 112.3 | 112.3 |
-| speed.ucity-cgb | 107 | 118.8 | 118.8 | 118.8 |
-| speed.ucity-dmg | 186.4 | 206.6 | 206.6 | 206.6 |
+| size_bytes.desktop | 35,637,920 | 35,977,476 | 35,977,476 | 35,977,476 |
+| size_bytes.wasm | 9,787,498 | 10,454,295 | 10,454,295 | 10,454,295 |
+| speed.geometrix-cgb | 68.3 | 70.55 | 70.55 | 70.55 |
+| speed.geometrix-dmg | 52.5 | 54.5 | 54.5 | 54.5 |
+| speed.tobudx-cgb | 95.4 | 100.45 | 100.45 | 100.45 |
+| speed.tobudx-dmg | 107.5 | 109.45 | 109.45 | 109.45 |
+| speed.ucity-cgb | 110.4 | 114.95 | 114.95 | 114.95 |
+| speed.ucity-dmg | 194.8 | 196.5 | 196.5 | 196.5 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
 | ci | success | | | |
 | eager | success | | | |
 | flatpak | success | | | |
-| libretro | cancelled | | | |
+| libretro | success | | | |
 | random_scenes | success | | | |
 | save_states | success | | | |
 | shootout_harness | success | | | |
@@ -60,6 +60,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 | Date | Commit | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-24 | `c9a0929` | passed | 6,793 | 261 | 107.5 | 95.4 | 92,797,684 | 86.2 | 9,787,498 |
 | 2026-10-23 | `5c61ac1` | 1 failed | 6,793 | 261 | 106.6 | 95.2 | 92,807,216 | 86.2 | 9,764,002 |
 | 2026-10-22 | `c0c507e` | passed | 6,793 | 261 | 167.3 | 182.2 | 92,807,229 | 86.2 | 9,774,603 |
 | 2026-10-21 | `13b20a6` | 1 failed | 6,793 | 261 | 212.8 | 196 | 92,807,202 | 86.2 | 10,484,013 |
