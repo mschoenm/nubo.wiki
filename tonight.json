@@ -2,14 +2,14 @@
   "changed_files": [],
   "changes_since": "8056d3dc337e6ed2bc8e88c36c355e68cf93f1b5",
   "commit": "8056d3dc337e6ed2bc8e88c36c355e68cf93f1b5",
-  "date": "2026-10-27",
+  "date": "2026-10-28",
   "part": {
     "files": [
-      "crates/nubo-core/src/address_bus/bank_utils.rs",
-      "crates/nubo-core/src/address_bus/boot_rom.rs",
-      "crates/nubo-core/src/address_bus/bulk_cycles.rs"
+      "crates/nubo-core/src/address_bus/mbc5.rs",
+      "crates/nubo-core/src/address_bus/speed_switch.rs",
+      "crates/nubo-core/src/address_bus/stop_mode.rs"
     ],
-    "lines": 314,
-    "name": "crates/nubo-core/src/address_bus/bank_utils + crates/nubo-core/src/address_bus/boot_rom + crates/nubo-core/src/address_bus/bulk_cycles"
+    "lines": 826,
+    "name": "crates/nubo-core/src/address_bus/mbc5 + crates/nubo-core/src/address_bus/speed_switch + crates/nubo-core/src/address_bus/stop_mode"
   }
 }
