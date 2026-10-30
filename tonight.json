@@ -2,14 +2,18 @@
   "changed_files": [],
   "changes_since": "8056d3dc337e6ed2bc8e88c36c355e68cf93f1b5",
   "commit": "8056d3dc337e6ed2bc8e88c36c355e68cf93f1b5",
-  "date": "2026-10-29",
+  "date": "2026-10-30",
   "part": {
     "files": [
-      "crates/nubo-core/src/cpu/post_boot.rs",
-      "crates/nubo-core/src/cpu/timers.rs",
-      "crates/nubo-core/src/emulator.rs"
+      "crates/nubo-frontend/src/gamepads.rs",
+      "crates/nubo-frontend/src/gamepads/frame.rs",
+      "crates/nubo-frontend/src/gamepads/tests.rs",
+      "crates/nubo-frontend/src/gamepads/thread.rs",
+      "crates/nubo-frontend/src/lcd.rs",
+      "crates/nubo-frontend/src/lcd/tests.rs",
+      "crates/nubo-frontend/src/lib.rs"
     ],
-    "lines": 1099,
-    "name": "crates/nubo-core/src/cpu/post_boot + crates/nubo-core/src/cpu/timers + crates/nubo-core/src/emulator.rs"
+    "lines": 672,
+    "name": "crates/nubo-frontend/src/gamepads + crates/nubo-frontend/src/lcd + crates/nubo-frontend/src/lib"
   }
 }
