@@ -1,12 +1,12 @@
 # Nightly metrics
 
-Latest night: 2026-10-30 at commit `8056d3d`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
+Latest night: 2026-10-31 at commit `8056d3d`. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
-- `speed.geometrix-dmg`: 49.2 against a 14-night median of 54.75
+- `speed.tobudx-dmg`: 98.5 against a 14-night median of 110.85
 
 ## Latest night
 
@@ -24,24 +24,24 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,411,918 | 173,099,677 | 173,099,691 | 173,099,691 |
-| instructions_per_emulated_second.geometrix-dmg | 154,125,541 | 154,175,222 | 154,175,238 | 154,175,238 |
-| instructions_per_emulated_second.tobudx-cgb | 137,444,248 | 138,117,464 | 138,117,468 | 138,117,468 |
-| instructions_per_emulated_second.tobudx-dmg | 92,774,652 | 92,807,209 | 92,807,218 | 92,807,218 |
-| instructions_per_emulated_second.ucity-cgb | 144,896,554 | 145,591,791 | 145,591,792 | 145,591,792 |
-| instructions_per_emulated_second.ucity-dmg | 78,030,594 | 78,081,393 | 78,081,402 | 78,081,402 |
+| instructions_per_emulated_second.geometrix-cgb | 172,384,555 | 173,086,479 | 173,099,690 | 173,099,690 |
+| instructions_per_emulated_second.geometrix-dmg | 154,098,096 | 154,161,885 | 154,175,232 | 154,175,232 |
+| instructions_per_emulated_second.tobudx-cgb | 137,416,786 | 138,112,584 | 138,117,465 | 138,117,465 |
+| instructions_per_emulated_second.tobudx-dmg | 92,747,177 | 92,802,444 | 92,807,216 | 92,807,216 |
+| instructions_per_emulated_second.ucity-cgb | 144,868,858 | 145,576,770 | 145,591,791 | 145,591,791 |
+| instructions_per_emulated_second.ucity-dmg | 78,002,883 | 78,067,489 | 78,081,393 | 78,081,393 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,620,072 | 35,637,920 | 35,780,392 | 35,780,392 |
-| size_bytes.wasm | 9,793,830 | 9,793,728 | 9,994,578 | 9,994,578 |
-| speed.geometrix-cgb | 68.5 | 70.95 | 69.8 | 69.8 |
-| speed.geometrix-dmg | 49.2 | 54.75 | 53.45 | 53.45 |
-| speed.tobudx-cgb | 96 | 101.25 | 97.7 | 97.7 |
-| speed.tobudx-dmg | 107.4 | 110.85 | 108.5 | 108.5 |
-| speed.ucity-cgb | 110.9 | 116.3 | 112.45 | 112.45 |
-| speed.ucity-dmg | 186.9 | 201.05 | 195.15 | 195.15 |
+| size_bytes.desktop | 35,620,112 | 35,630,928 | 35,637,920 | 35,637,920 |
+| size_bytes.wasm | 9,793,830 | 9,793,728 | 9,793,830 | 9,793,830 |
+| speed.geometrix-cgb | 67.6 | 70.95 | 69.4 | 69.4 |
+| speed.geometrix-dmg | 51.1 | 54.75 | 53.2 | 53.2 |
+| speed.tobudx-cgb | 92.9 | 101.25 | 96.9 | 96.9 |
+| speed.tobudx-dmg | 98.5 | 110.85 | 107.6 | 107.6 |
+| speed.ucity-cgb | 109.6 | 116.3 | 111.1 | 111.1 |
+| speed.ucity-dmg | 185 | 201.05 | 194.8 | 194.8 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
@@ -60,6 +60,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 | Date | Commit | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-31 | `8056d3d` | passed | 6,793 | 261 | 98.5 | 92.9 | 92,747,177 | 86.2 | 9,793,830 |
 | 2026-10-30 | `8056d3d` | passed | 6,793 | 261 | 107.4 | 96 | 92,774,652 | 86.2 | 9,793,830 |
 | 2026-10-29 | `8056d3d` | passed | 6,793 | 261 | 106.8 | 95.8 | 92,774,656 | 86.2 | 9,793,830 |
 | 2026-10-28 | `8056d3d` | passed | 6,793 | 261 | 195.5 | 178.6 | 92,774,877 | 86.2 | 9,793,625 |
