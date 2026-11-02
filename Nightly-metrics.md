@@ -1,6 +1,6 @@
 # Nightly metrics
 
-Latest night: 2026-11-01 at commit `8b50460` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-02 at commit `8b50460` on Intel(R) Xeon(R) 6975P-C. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
@@ -8,7 +8,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 None against the 14-night medians.
 
-Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 7763 64-Core Processor, and it takes 5.
+Speed isn't judged tonight: only 0 earlier nights ran on Intel(R) Xeon(R) 6975P-C, and it takes 5.
 
 ## Latest night
 
@@ -26,24 +26,24 @@ Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 7763 64-Core P
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,337,392 | 173,073,294 | 173,099,677 | 173,099,677 |
-| instructions_per_emulated_second.geometrix-dmg | 154,050,997 | 154,148,551 | 154,175,222 | 154,175,222 |
-| instructions_per_emulated_second.tobudx-cgb | 137,368,139 | 138,107,699 | 138,117,464 | 138,117,464 |
-| instructions_per_emulated_second.tobudx-dmg | 92,698,576 | 92,797,685 | 92,807,209 | 92,807,209 |
-| instructions_per_emulated_second.ucity-cgb | 144,797,182 | 145,561,747 | 145,591,791 | 145,591,791 |
-| instructions_per_emulated_second.ucity-dmg | 77,931,234 | 78,053,583 | 78,081,393 | 78,081,393 |
+| instructions_per_emulated_second.geometrix-cgb | 172,337,360 | 172,742,722 | 173,099,664 | 173,099,664 |
+| instructions_per_emulated_second.geometrix-dmg | 154,050,982 | 154,137,161 | 154,175,211 | 154,175,211 |
+| instructions_per_emulated_second.tobudx-cgb | 137,368,119 | 137,776,087 | 138,117,462 | 138,117,462 |
+| instructions_per_emulated_second.tobudx-dmg | 92,698,549 | 92,786,281 | 92,807,202 | 92,807,202 |
+| instructions_per_emulated_second.ucity-cgb | 144,797,151 | 145,229,270 | 145,591,790 | 145,591,790 |
+| instructions_per_emulated_second.ucity-dmg | 77,931,211 | 78,042,204 | 78,081,392 | 78,081,392 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
 | size_bytes.desktop | 35,531,384 | 35,623,936 | 35,637,920 | 35,637,920 |
-| size_bytes.wasm | 9,792,301 | 9,793,728 | 9,793,830 | 9,793,830 |
-| speed.geometrix-cgb | 68.1 |  |  |  |
-| speed.geometrix-dmg | 51.8 |  |  |  |
-| speed.tobudx-cgb | 94.9 |  |  |  |
-| speed.tobudx-dmg | 104.8 |  |  |  |
-| speed.ucity-cgb | 110.4 |  |  |  |
-| speed.ucity-dmg | 186.1 |  |  |  |
+| size_bytes.wasm | 9,792,301 | 9,793,625 | 9,793,830 | 9,793,830 |
+| speed.geometrix-cgb | 103.8 |  |  |  |
+| speed.geometrix-dmg | 76.9 |  |  |  |
+| speed.tobudx-cgb | 144.5 |  |  |  |
+| speed.tobudx-dmg | 155 |  |  |  |
+| speed.ucity-cgb | 164.7 |  |  |  |
+| speed.ucity-dmg | 274.1 |  |  |  |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
@@ -62,6 +62,7 @@ Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 7763 64-Core P
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-02 | `8b50460` | Intel(R) Xeon(R) 6975P-C | passed | 6,793 | 261 | 155 | 144.5 | 92,698,549 | 86.2 | 9,792,301 |
 | 2026-11-01 | `8b50460` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 104.8 | 94.9 | 92,698,576 | 86.2 | 9,792,301 |
 | 2026-10-31 | `8056d3d` |  | passed | 6,793 | 261 | 98.5 | 92.9 | 92,747,177 | 86.2 | 9,793,830 |
 | 2026-10-30 | `8056d3d` |  | passed | 6,793 | 261 | 107.4 | 96 | 92,774,652 | 86.2 | 9,793,830 |
