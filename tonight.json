@@ -1,32 +1,14 @@
 {
-  "changed_files": [
-    "crates/nubo-frontend/src/library.rs",
-    "crates/nubo-frontend/src/library/browser_store.rs",
-    "crates/nubo-frontend/src/library/tests.rs",
-    "crates/nubo-frontend/src/library/watcher.rs",
-    "crates/nubo-frontend/src/session/pacing.rs",
-    "crates/nubo-frontend/src/session/screen_refresh.rs",
-    "crates/nubo-frontend/src/session/screen_refresh/refresh_clock.rs",
-    "crates/nubo-frontend/src/storage/names.rs",
-    "crates/nubo-frontend/src/storage/names/tests.rs",
-    "frontends/nubo/src/app.rs",
-    "frontends/nubo/src/app/dialogs.rs",
-    "frontends/nubo/src/app/library_screen.rs"
-  ],
-  "changes_since": "8b504606e948411d99c72260cd882baad93c0d4f",
+  "changed_files": [],
+  "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-03",
+  "date": "2026-11-04",
   "part": {
     "files": [
-      "frontends/nubo/src/dialog.rs",
-      "frontends/nubo/src/efficiency.rs",
-      "frontends/nubo/src/efficiency/tests.rs",
-      "frontends/nubo/src/game.rs",
-      "frontends/nubo/src/game/tests.rs",
-      "frontends/nubo/src/input.rs",
-      "frontends/nubo/src/input/tests.rs"
+      "crates/nubo-core/src/sgb/nubo_border.rs",
+      "crates/nubo-core/src/sgb/packets.rs"
     ],
-    "lines": 1054,
-    "name": "frontends/nubo/src/dialog + frontends/nubo/src/efficiency + frontends/nubo/src/game + frontends/nubo/src/input"
+    "lines": 921,
+    "name": "crates/nubo-core/src/sgb/nubo_border + crates/nubo-core/src/sgb/packets"
   }
 }
