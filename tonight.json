@@ -2,13 +2,15 @@
   "changed_files": [],
   "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-04",
+  "date": "2026-11-05",
   "part": {
     "files": [
-      "crates/nubo-core/src/sgb/nubo_border.rs",
-      "crates/nubo-core/src/sgb/packets.rs"
+      "crates/nubo-frontend/src/picture.rs",
+      "crates/nubo-frontend/src/picture/tests.rs",
+      "crates/nubo-frontend/src/rom.rs",
+      "crates/nubo-frontend/src/rom/tests.rs"
     ],
-    "lines": 921,
-    "name": "crates/nubo-core/src/sgb/nubo_border + crates/nubo-core/src/sgb/packets"
+    "lines": 562,
+    "name": "crates/nubo-frontend/src/picture + crates/nubo-frontend/src/rom"
   }
 }

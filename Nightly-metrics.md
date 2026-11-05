@@ -1,14 +1,14 @@
 # Nightly metrics
 
-Latest night: 2026-11-04 at commit `bb0aa22` on AMD EPYC 9V45 96-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-05 at commit `bb0aa22` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
-- Test job `unit_tests`: failure
+None against the 14-night medians.
 
-Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 9V45 96-Core Processor, and it takes 5.
+Speed isn't judged tonight: only 2 earlier nights ran on AMD EPYC 7763 64-Core Processor, and it takes 5.
 
 ## Latest night
 
@@ -26,24 +26,24 @@ Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 9V45 96-Core P
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,337,349 | 172,412,146 | 173,073,294 | 173,073,294 |
-| instructions_per_emulated_second.geometrix-dmg | 154,050,966 | 154,125,764 | 154,148,558 | 154,148,558 |
-| instructions_per_emulated_second.tobudx-cgb | 137,368,097 | 137,444,480 | 138,107,705 | 138,107,705 |
-| instructions_per_emulated_second.tobudx-dmg | 92,698,530 | 92,774,874 | 92,797,686 | 92,797,686 |
-| instructions_per_emulated_second.ucity-cgb | 144,797,140 | 144,896,774 | 145,561,750 | 145,561,750 |
-| instructions_per_emulated_second.ucity-dmg | 77,931,200 | 78,030,817 | 78,053,586 | 78,053,586 |
+| instructions_per_emulated_second.geometrix-cgb | 172,337,359 | 172,412,030 | 173,073,294 | 173,073,294 |
+| instructions_per_emulated_second.geometrix-dmg | 154,050,964 | 154,125,658 | 154,148,551 | 154,148,551 |
+| instructions_per_emulated_second.tobudx-cgb | 137,368,113 | 137,444,364 | 138,107,699 | 138,107,699 |
+| instructions_per_emulated_second.tobudx-dmg | 92,698,543 | 92,774,764 | 92,797,685 | 92,797,685 |
+| instructions_per_emulated_second.ucity-cgb | 144,797,138 | 144,896,669 | 145,561,747 | 145,561,747 |
+| instructions_per_emulated_second.ucity-dmg | 77,931,208 | 78,030,710 | 78,053,583 | 78,053,583 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,569,968 | 35,620,092 | 35,623,936 | 35,623,936 |
-| size_bytes.wasm | 9,793,505 | 9,793,565 | 9,793,830 | 9,793,830 |
-| speed.geometrix-cgb | 135.5 |  |  |  |
-| speed.geometrix-dmg | 105.5 |  |  |  |
-| speed.tobudx-cgb | 182.7 |  |  |  |
-| speed.tobudx-dmg | 182.9 |  |  |  |
-| speed.ucity-cgb | 219.7 |  |  |  |
-| speed.ucity-dmg | 373.3 |  |  |  |
+| size_bytes.desktop | 35,569,968 | 35,620,072 | 35,623,936 | 35,623,936 |
+| size_bytes.wasm | 9,793,505 | 9,793,505 | 9,793,728 | 9,793,728 |
+| speed.geometrix-cgb | 54.1 | 67.85 | 67.85 | 67.85 |
+| speed.geometrix-dmg | 52.4 | 52.2 | 52.2 | 52.2 |
+| speed.tobudx-cgb | 93.2 | 95.1 | 95.1 | 95.1 |
+| speed.tobudx-dmg | 103.9 | 105.75 | 105.75 | 105.75 |
+| speed.ucity-cgb | 110.5 | 110.05 | 110.05 | 110.05 |
+| speed.ucity-dmg | 186.3 | 186.25 | 186.25 | 186.25 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
@@ -54,7 +54,7 @@ Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 9V45 96-Core P
 | random_scenes | success | | | |
 | save_states | success | | | |
 | shootout_harness | success | | | |
-| unit_tests | failure | | | |
+| unit_tests | success | | | |
 | verify_boot | success | | | |
 | windows | success | | | |
 
@@ -62,6 +62,7 @@ Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 9V45 96-Core P
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-05 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 103.9 | 93.2 | 92,698,543 | 86.2 | 9,793,505 |
 | 2026-11-04 | `bb0aa22` | AMD EPYC 9V45 96-Core Processor | 1 failed | 6,793 | 261 | 182.9 | 182.7 | 92,698,530 | 86.2 | 9,793,505 |
 | 2026-11-03 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 106.7 | 95.3 | 92,698,580 | 86.2 | 9,793,505 |
 | 2026-11-02 | `8b50460` | Intel(R) Xeon(R) 6975P-C | passed | 6,793 | 261 | 155 | 144.5 | 92,698,549 | 86.2 | 9,792,301 |
