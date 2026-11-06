@@ -2,15 +2,13 @@
   "changed_files": [],
   "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-05",
+  "date": "2026-11-06",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/picture.rs",
-      "crates/nubo-frontend/src/picture/tests.rs",
-      "crates/nubo-frontend/src/rom.rs",
-      "crates/nubo-frontend/src/rom/tests.rs"
+      "crates/nubo-serializable-derive/src/lib.rs",
+      "crates/nubo-serializable-derive/src/tests.rs"
     ],
-    "lines": 562,
-    "name": "crates/nubo-frontend/src/picture + crates/nubo-frontend/src/rom"
+    "lines": 279,
+    "name": "crates/nubo-serializable-derive"
   }
 }
