@@ -2,13 +2,16 @@
   "changed_files": [],
   "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-06",
+  "date": "2026-11-07",
   "part": {
     "files": [
-      "crates/nubo-serializable-derive/src/lib.rs",
-      "crates/nubo-serializable-derive/src/tests.rs"
+      "frontends/nubo/src/app/window_events.rs",
+      "frontends/nubo/src/app/window_events/tests.rs",
+      "frontends/nubo/src/command_line.rs",
+      "frontends/nubo/src/command_line/parser.rs",
+      "frontends/nubo/src/command_line/tests.rs"
     ],
-    "lines": 279,
-    "name": "crates/nubo-serializable-derive"
+    "lines": 1055,
+    "name": "frontends/nubo/src/app/window_events + frontends/nubo/src/command_line"
   }
 }
