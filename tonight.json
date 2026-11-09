@@ -2,21 +2,13 @@
   "changed_files": [],
   "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-08",
+  "date": "2026-11-09",
   "part": {
     "files": [
-      "frontends/nubo/src/main.rs",
-      "frontends/nubo/src/menu_presses.rs",
-      "frontends/nubo/src/menu_presses/tests.rs",
-      "frontends/nubo/src/rom_picker.rs",
-      "frontends/nubo/src/selection.rs",
-      "frontends/nubo/src/selection/tests.rs",
-      "frontends/nubo/src/settings.rs",
-      "frontends/nubo/src/settings/tests.rs",
-      "frontends/nubo/src/subscriptions.rs",
-      "frontends/nubo/src/tests.rs"
+      "frontends/nubo-libretro/src/ffi/tests.rs",
+      "frontends/nubo-libretro/src/lib.rs"
     ],
-    "lines": 1181,
-    "name": "frontends/nubo/src/main + frontends/nubo/src/menu_presses + frontends/nubo/src/rom_picker + frontends/nubo/src/selection + frontends/nubo/src/settings + frontends/nubo/src/subscriptions + frontends/nubo/src/tests"
+    "lines": 1001,
+    "name": "frontends/nubo-libretro/src/ffi/tests + frontends/nubo-libretro/src/lib"
   }
 }

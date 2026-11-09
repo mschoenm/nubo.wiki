@@ -1,12 +1,14 @@
 # Nightly metrics
 
-Latest night: 2026-11-08 at commit `bb0aa22` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-09 at commit `bb0aa22` on AMD EPYC 9V74 80-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
 None against the 14-night medians.
+
+Speed isn't judged tonight: only 0 earlier nights ran on AMD EPYC 9V74 80-Core Processor, and it takes 5.
 
 ## Latest night
 
@@ -24,24 +26,24 @@ None against the 14-night medians.
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,337,359 | 172,360,974 | 172,412,151 | 172,412,151 |
-| instructions_per_emulated_second.geometrix-dmg | 154,050,971 | 154,074,547 | 154,125,778 | 154,125,778 |
-| instructions_per_emulated_second.tobudx-cgb | 137,368,113 | 137,392,463 | 137,444,480 | 137,444,480 |
-| instructions_per_emulated_second.tobudx-dmg | 92,698,558 | 92,722,879 | 92,774,877 | 92,774,877 |
-| instructions_per_emulated_second.ucity-cgb | 144,797,149 | 144,833,020 | 144,896,795 | 144,896,795 |
-| instructions_per_emulated_second.ucity-dmg | 77,931,197 | 77,967,059 | 78,030,829 | 78,030,829 |
+| instructions_per_emulated_second.geometrix-cgb | 172,337,355 | 172,337,385 | 172,412,151 | 172,412,151 |
+| instructions_per_emulated_second.geometrix-dmg | 154,050,967 | 154,050,997 | 154,125,772 | 154,125,772 |
+| instructions_per_emulated_second.tobudx-cgb | 137,368,109 | 137,368,134 | 137,444,480 | 137,444,480 |
+| instructions_per_emulated_second.tobudx-dmg | 92,698,546 | 92,698,578 | 92,774,877 | 92,774,877 |
+| instructions_per_emulated_second.ucity-cgb | 144,797,144 | 144,797,182 | 144,896,787 | 144,896,787 |
+| instructions_per_emulated_second.ucity-dmg | 77,931,197 | 77,931,234 | 78,030,826 | 78,030,826 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,569,968 | 35,595,020 | 35,623,936 | 35,623,936 |
+| size_bytes.desktop | 35,569,968 | 35,569,968 | 35,622,024 | 35,622,024 |
 | size_bytes.wasm | 9,793,505 | 9,793,505 | 9,793,625 | 9,793,625 |
-| speed.geometrix-cgb | 68.2 | 68.1 | 68.1 | 68.1 |
-| speed.geometrix-dmg | 52.4 | 52.4 | 52.4 | 52.4 |
-| speed.tobudx-cgb | 96.1 | 95.3 | 95.3 | 95.3 |
-| speed.tobudx-dmg | 106.8 | 106.7 | 106.7 | 106.7 |
-| speed.ucity-cgb | 110.1 | 110.4 | 110.4 | 110.4 |
-| speed.ucity-dmg | 184.9 | 186.3 | 186.3 | 186.3 |
+| speed.geometrix-cgb | 91.9 |  |  |  |
+| speed.geometrix-dmg | 73.5 |  |  |  |
+| speed.tobudx-cgb | 127.7 |  |  |  |
+| speed.tobudx-dmg | 142.7 |  |  |  |
+| speed.ucity-cgb | 148.9 |  |  |  |
+| speed.ucity-dmg | 251.9 |  |  |  |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
@@ -60,6 +62,7 @@ None against the 14-night medians.
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-09 | `bb0aa22` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 142.7 | 127.7 | 92,698,546 | 86.2 | 9,793,505 |
 | 2026-11-08 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 106.8 | 96.1 | 92,698,558 | 86.2 | 9,793,505 |
 | 2026-11-07 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 107.4 | 96.2 | 92,698,550 | 86.2 | 9,793,505 |
 | 2026-11-06 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 107.2 | 96.1 | 92,698,543 | 86.2 | 9,793,505 |
