@@ -2,13 +2,16 @@
   "changed_files": [],
   "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
   "commit": "bb0aa22483e32624a76edb756812712490c21d21",
-  "date": "2026-11-09",
+  "date": "2026-11-10",
   "part": {
     "files": [
-      "frontends/nubo-libretro/src/ffi/tests.rs",
-      "frontends/nubo-libretro/src/lib.rs"
+      "frontends/nubo-libretro/src/options.rs",
+      "frontends/nubo-libretro/src/options/tests.rs",
+      "frontends/nubo-libretro/src/test_roms.rs",
+      "frontends/nubo-libretro/tests/exports.rs",
+      "frontends/nubo-libretro/tests/info_file.rs"
     ],
-    "lines": 1001,
-    "name": "frontends/nubo-libretro/src/ffi/tests + frontends/nubo-libretro/src/lib"
+    "lines": 575,
+    "name": "frontends/nubo-libretro/src/options + frontends/nubo-libretro/src/test_roms + frontends/nubo-libretro/tests"
   }
 }
