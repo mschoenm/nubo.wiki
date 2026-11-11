@@ -1,14 +1,14 @@
 # Nightly metrics
 
-Latest night: 2026-11-10 at commit `bb0aa22` on INTEL(R) XEON(R) PLATINUM 8573C. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-11 at commit `bb0aa22` on AMD EPYC 9V74 80-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
-- Test job `libretro`: cancelled
+None against the 14-night medians.
 
-Speed isn't judged tonight: only 0 earlier nights ran on INTEL(R) XEON(R) PLATINUM 8573C, and it takes 5.
+Speed isn't judged tonight: only 1 earlier nights ran on AMD EPYC 9V74 80-Core Processor, and it takes 5.
 
 ## Latest night
 
@@ -26,31 +26,31 @@ Speed isn't judged tonight: only 0 earlier nights ran on INTEL(R) XEON(R) PLATIN
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,337,355 | 172,337,369 | 172,412,150 | 172,412,150 |
-| instructions_per_emulated_second.geometrix-dmg | 154,050,969 | 154,050,990 | 154,125,766 | 154,125,766 |
-| instructions_per_emulated_second.tobudx-cgb | 137,368,111 | 137,368,124 | 137,444,480 | 137,444,480 |
-| instructions_per_emulated_second.tobudx-dmg | 92,698,536 | 92,698,567 | 92,774,876 | 92,774,876 |
-| instructions_per_emulated_second.ucity-cgb | 144,797,139 | 144,797,167 | 144,896,778 | 144,896,778 |
-| instructions_per_emulated_second.ucity-dmg | 77,931,195 | 77,931,223 | 78,030,823 | 78,030,823 |
+| instructions_per_emulated_second.geometrix-cgb | 172,337,355 | 172,337,360 | 172,412,146 | 172,412,146 |
+| instructions_per_emulated_second.geometrix-dmg | 154,050,967 | 154,050,977 | 154,125,764 | 154,125,764 |
+| instructions_per_emulated_second.tobudx-cgb | 137,368,109 | 137,368,116 | 137,444,480 | 137,444,480 |
+| instructions_per_emulated_second.tobudx-dmg | 92,698,530 | 92,698,554 | 92,774,874 | 92,774,874 |
+| instructions_per_emulated_second.ucity-cgb | 144,797,144 | 144,797,150 | 144,896,774 | 144,896,774 |
+| instructions_per_emulated_second.ucity-dmg | 77,931,189 | 77,931,210 | 78,030,817 | 78,030,817 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,569,968 | 35,569,968 | 35,620,112 | 35,620,112 |
-| size_bytes.wasm | 9,793,505 | 9,793,505 | 9,793,625 | 9,793,625 |
-| speed.geometrix-cgb | 76.8 |  |  |  |
-| speed.geometrix-dmg | 58.4 |  |  |  |
-| speed.tobudx-cgb | 107.7 |  |  |  |
-| speed.tobudx-dmg | 118.3 |  |  |  |
-| speed.ucity-cgb | 122.3 |  |  |  |
-| speed.ucity-dmg | 212.7 |  |  |  |
+| size_bytes.desktop | 35,569,968 | 35,569,968 | 35,620,092 | 35,620,092 |
+| size_bytes.wasm | 9,793,505 | 9,793,505 | 9,793,565 | 9,793,565 |
+| speed.geometrix-cgb | 90 | 91.9 | 91.9 | 91.9 |
+| speed.geometrix-dmg | 72.6 | 73.5 | 73.5 | 73.5 |
+| speed.tobudx-cgb | 127.7 | 127.7 | 127.7 | 127.7 |
+| speed.tobudx-dmg | 142.9 | 142.7 | 142.7 | 142.7 |
+| speed.ucity-cgb | 148.4 | 148.9 | 148.9 | 148.9 |
+| speed.ucity-dmg | 251.9 | 251.9 | 251.9 | 251.9 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
 | ci | success | | | |
 | eager | success | | | |
 | flatpak | success | | | |
-| libretro | cancelled | | | |
+| libretro | success | | | |
 | random_scenes | success | | | |
 | save_states | success | | | |
 | shootout_harness | success | | | |
@@ -62,6 +62,7 @@ Speed isn't judged tonight: only 0 earlier nights ran on INTEL(R) XEON(R) PLATIN
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-11 | `bb0aa22` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 142.9 | 127.7 | 92,698,530 | 86.2 | 9,793,505 |
 | 2026-11-10 | `bb0aa22` | INTEL(R) XEON(R) PLATINUM 8573C | 1 failed | 6,793 | 261 | 118.3 | 107.7 | 92,698,536 | 86.2 | 9,793,505 |
 | 2026-11-09 | `bb0aa22` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 142.7 | 127.7 | 92,698,546 | 86.2 | 9,793,505 |
 | 2026-11-08 | `bb0aa22` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 106.8 | 96.1 | 92,698,558 | 86.2 | 9,793,505 |
