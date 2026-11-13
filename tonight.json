@@ -1,27 +1,14 @@
 {
-  "changed_files": [
-    "crates/nubo-frontend/src/library/tests.rs",
-    "crates/nubo-frontend/src/save_states/tests.rs",
-    "crates/nubo-frontend/src/session/screen_refresh.rs",
-    "crates/nubo-frontend/src/storage/names/tests.rs",
-    "crates/nubo-frontend/src/storage/tests.rs",
-    "crates/nubo-frontend/src/updates.rs",
-    "crates/nubo-frontend/tests/existing_data_folder.rs",
-    "frontends/nubo/src/efficiency/tests.rs",
-    "frontends/nubo/src/game/tests.rs"
-  ],
-  "changes_since": "bb0aa22483e32624a76edb756812712490c21d21",
+  "changed_files": [],
+  "changes_since": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
   "commit": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
-  "date": "2026-11-12",
+  "date": "2026-11-13",
   "part": {
     "files": [
-      "xtask/src/compare_emulators/build.rs",
-      "xtask/src/download_page.rs",
-      "xtask/src/flatpak.rs",
-      "xtask/src/flatpak/tests.rs",
-      "xtask/src/icon.rs"
+      "crates/nubo-core/src/address_bus/tests.rs",
+      "crates/nubo-core/src/address_bus/write_timing.rs"
     ],
-    "lines": 1085,
-    "name": "xtask/src/compare_emulators/build + xtask/src/download_page + xtask/src/flatpak + xtask/src/icon"
+    "lines": 978,
+    "name": "crates/nubo-core/src/address_bus/tests + crates/nubo-core/src/address_bus/write_timing"
   }
 }
