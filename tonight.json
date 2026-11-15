@@ -2,15 +2,14 @@
   "changed_files": [],
   "changes_since": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
   "commit": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
-  "date": "2026-11-14",
+  "date": "2026-11-15",
   "part": {
     "files": [
-      "crates/nubo-core/src/apu/blep.rs",
-      "crates/nubo-core/src/apu/catch_up.rs",
-      "crates/nubo-core/src/apu/envelope.rs",
-      "crates/nubo-core/src/apu/length.rs"
+      "crates/nubo-frontend/src/scenes.rs",
+      "crates/nubo-frontend/src/scenes/tests.rs",
+      "crates/nubo-frontend/src/screenshots.rs"
     ],
-    "lines": 1119,
-    "name": "crates/nubo-core/src/apu/blep + crates/nubo-core/src/apu/catch_up + crates/nubo-core/src/apu/envelope + crates/nubo-core/src/apu/length"
+    "lines": 462,
+    "name": "crates/nubo-frontend/src/scenes + crates/nubo-frontend/src/screenshots"
   }
 }
