@@ -1,12 +1,14 @@
 # Nightly metrics
 
-Latest night: 2026-11-15 at commit `8ef4291` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-16 at commit `8ef4291` on Intel(R) Xeon(R) 6975P-C. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
 None against the 14-night medians.
+
+Speed isn't judged tonight: only 1 earlier nights ran on Intel(R) Xeon(R) 6975P-C, and it takes 5.
 
 ## Latest night
 
@@ -24,24 +26,24 @@ None against the 14-night medians.
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,345,042 | 172,337,359 | 172,411,918 | 172,411,918 |
-| instructions_per_emulated_second.geometrix-dmg | 154,058,761 | 154,050,971 | 154,125,548 | 154,125,548 |
-| instructions_per_emulated_second.tobudx-cgb | 137,369,873 | 137,368,113 | 137,444,248 | 137,444,248 |
-| instructions_per_emulated_second.tobudx-dmg | 92,700,568 | 92,698,550 | 92,774,654 | 92,774,654 |
-| instructions_per_emulated_second.ucity-cgb | 144,797,964 | 144,797,149 | 144,896,561 | 144,896,561 |
-| instructions_per_emulated_second.ucity-dmg | 77,931,013 | 77,931,200 | 78,030,602 | 78,030,602 |
+| instructions_per_emulated_second.geometrix-cgb | 172,345,034 | 172,337,359 | 172,411,918 | 172,411,918 |
+| instructions_per_emulated_second.geometrix-dmg | 154,058,739 | 154,050,971 | 154,125,541 | 154,125,541 |
+| instructions_per_emulated_second.tobudx-cgb | 137,369,869 | 137,368,113 | 137,444,248 | 137,444,248 |
+| instructions_per_emulated_second.tobudx-dmg | 92,700,569 | 92,698,550 | 92,774,652 | 92,774,652 |
+| instructions_per_emulated_second.ucity-cgb | 144,797,953 | 144,797,149 | 144,896,554 | 144,896,554 |
+| instructions_per_emulated_second.ucity-dmg | 77,931,002 | 77,931,199 | 78,030,594 | 78,030,594 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
-| size_bytes.desktop | 35,729,232 | 35,569,968 | 35,622,024 | 35,622,024 |
+| size_bytes.desktop | 35,729,232 | 35,569,968 | 35,623,936 | 35,623,936 |
 | size_bytes.wasm | 9,846,728 | 9,793,505 | 9,793,625 | 9,793,625 |
-| speed.geometrix-cgb | 68.2 | 68.1 | 68.1 | 68.1 |
-| speed.geometrix-dmg | 53.2 | 52.4 | 52.4 | 52.4 |
-| speed.tobudx-cgb | 95.7 | 95.7 | 95.7 | 95.7 |
-| speed.tobudx-dmg | 104.5 | 106.75 | 106.75 | 106.75 |
-| speed.ucity-cgb | 109.2 | 110.25 | 110.25 | 110.25 |
-| speed.ucity-dmg | 189.3 | 186.2 | 186.2 | 186.2 |
+| speed.geometrix-cgb | 102.8 | 103.8 | 103.8 | 103.8 |
+| speed.geometrix-dmg | 76.4 | 76.9 | 76.9 | 76.9 |
+| speed.tobudx-cgb | 140.2 | 144.5 | 144.5 | 144.5 |
+| speed.tobudx-dmg | 155.8 | 155 | 155 | 155 |
+| speed.ucity-cgb | 163.9 | 164.7 | 164.7 | 164.7 |
+| speed.ucity-dmg | 280.2 | 274.1 | 274.1 | 274.1 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | success | | | |
@@ -60,6 +62,7 @@ None against the 14-night medians.
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-16 | `8ef4291` | Intel(R) Xeon(R) 6975P-C | passed | 6,793 | 261 | 155.8 | 140.2 | 92,700,569 | 86.2 | 9,846,728 |
 | 2026-11-15 | `8ef4291` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 104.5 | 95.7 | 92,700,568 | 86.2 | 9,846,728 |
 | 2026-11-14 | `8ef4291` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 141.6 | 125.9 | 92,700,560 | 86.2 | 9,846,728 |
 | 2026-11-13 | `8ef4291` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 107.3 | 98.2 | 92,700,560 | 86.2 | 9,846,728 |
@@ -89,4 +92,3 @@ None against the 14-night medians.
 | 2026-10-20 | `60bcea9` |  | passed | 6,793 | 261 | 112.3 | 104 | 92,807,220 | 86.2 | 10,484,064 |
 | 2026-10-18 | `f7c8aab` |  | passed | 6,793 | 261 | 208 | 191.4 | 93,328,713 | 86.2 | 10,459,857 |
 | 2026-10-17 | `81a8dea` |  | passed | 6,793 | 261 | 106.5 | 96.9 | 93,328,762 | 86.2 | 10,448,732 |
-| 2026-10-16 | `2fc04d1` |  | passed | 6,793 | 261 | 146.7 | 131.6 | 92,977,465 | 86.2 | 11,327,144 |
