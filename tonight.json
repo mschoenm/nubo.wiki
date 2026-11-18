@@ -2,15 +2,13 @@
   "changed_files": [],
   "changes_since": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
   "commit": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
-  "date": "2026-11-17",
+  "date": "2026-11-18",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/settings.rs",
-      "crates/nubo-frontend/src/settings/tests.rs",
-      "crates/nubo-frontend/src/sgb_menu.rs",
-      "crates/nubo-frontend/src/sgb_menu/tests.rs"
+      "frontends/nubo/src/app/scenes.rs",
+      "frontends/nubo/src/app/scenes/tests.rs"
     ],
-    "lines": 1085,
-    "name": "crates/nubo-frontend/src/settings + crates/nubo-frontend/src/sgb_menu"
+    "lines": 862,
+    "name": "frontends/nubo/src/app/scenes"
   }
 }
