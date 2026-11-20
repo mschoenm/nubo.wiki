@@ -1,34 +1,14 @@
 {
-  "changed_files": [
-    "crates/nubo-core/src/apu/blep.rs",
-    "crates/nubo-frontend/src/desktop_font.rs",
-    "crates/nubo-frontend/src/screenshots.rs",
-    "crates/nubo-frontend/src/sgb_menu.rs",
-    "crates/nubo-frontend/src/storage/names.rs",
-    "frontends/nubo-libretro/src/ffi.rs",
-    "frontends/nubo-libretro/tests/exports.rs",
-    "frontends/nubo/src/app/scenes.rs",
-    "frontends/nubo/src/menu_presses.rs",
-    "tools/nubo-headless/src/main.rs",
-    "xtask/src/compare_emulators/build.rs",
-    "xtask/src/licenses.rs",
-    "xtask/src/main.rs",
-    "xtask/src/metrics.rs",
-    "xtask/src/screenshots/gnome.rs"
-  ],
-  "changes_since": "8ef4291e571b29e7a70b278d6fb1cee694e4f997",
+  "changed_files": [],
+  "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-19",
+  "date": "2026-11-20",
   "part": {
     "files": [
-      "frontends/nubo/src/ui/toasts.rs",
-      "frontends/nubo/src/ui/toasts/tests.rs",
-      "frontends/nubo/src/ui/widgets.rs",
-      "frontends/nubo/src/ui/widgets/tests.rs",
-      "frontends/nubo/src/version.rs",
-      "frontends/nubo/src/version/tests.rs"
+      "frontends/nubo/src/views.rs",
+      "frontends/nubo/src/views/dialog.rs"
     ],
-    "lines": 989,
-    "name": "frontends/nubo/src/ui/toasts + frontends/nubo/src/ui/widgets + frontends/nubo/src/version"
+    "lines": 351,
+    "name": "frontends/nubo/src/views.rs + frontends/nubo/src/views/dialog"
   }
 }
