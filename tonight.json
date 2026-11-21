@@ -2,13 +2,13 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-20",
+  "date": "2026-11-21",
   "part": {
     "files": [
-      "frontends/nubo/src/views.rs",
-      "frontends/nubo/src/views/dialog.rs"
+      "xtask/src/benchmark_roms.rs",
+      "xtask/src/compare_emulators.rs"
     ],
-    "lines": 351,
-    "name": "frontends/nubo/src/views.rs + frontends/nubo/src/views/dialog"
+    "lines": 1114,
+    "name": "xtask/src/benchmark_roms + xtask/src/compare_emulators.rs"
   }
 }
