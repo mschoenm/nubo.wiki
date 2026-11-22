@@ -2,13 +2,14 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "part": {
     "files": [
-      "xtask/src/benchmark_roms.rs",
-      "xtask/src/compare_emulators.rs"
+      "xtask/src/install.rs",
+      "xtask/src/install/tests.rs",
+      "xtask/src/libretro.rs"
     ],
-    "lines": 1114,
-    "name": "xtask/src/benchmark_roms + xtask/src/compare_emulators.rs"
+    "lines": 688,
+    "name": "xtask/src/install + xtask/src/libretro"
   }
 }
