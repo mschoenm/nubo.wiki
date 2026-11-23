@@ -1,11 +1,12 @@
 # Nightly metrics
 
-Latest night: 2026-11-22 at commit `2fc6e18` on AMD EPYC 9V74 80-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-23 at commit `2fc6e18` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
 ## Regressions
 
+- Test job `advisories`: failure
 - `size_bytes.wasm`: 10,398,157 against a 14-night median of 9,846,728
 
 ## Latest night
@@ -14,7 +15,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | --- | --- | --- | --- | --- |
 | efficiency.fast_forward.buffers_per_second | 344.6 | 344.6 | 344.6 | 344.6 |
 | efficiency.fast_forward.frames_per_second | 119.2 | 119.2 | 119.2 | 119.2 |
-| efficiency.fast_forward.wakeups_per_second | 344.6 | 344.6 | 344.6 | 344.6 |
+| efficiency.fast_forward.wakeups_per_second | 344.4 | 344.6 | 344.6 | 344.6 |
 | efficiency.paused.buffers_per_second | 0 | 0 | 0 | 0 |
 | efficiency.paused.frames_per_second | 0 | 0 | 0 | 0 |
 | efficiency.paused.wakeups_per_second | 0 | 0 | 0 | 0 |
@@ -24,27 +25,27 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,324,180 | 172,341,194 | 172,345,042 | 172,345,042 |
-| instructions_per_emulated_second.geometrix-dmg | 154,041,164 | 154,054,855 | 154,058,761 | 154,058,761 |
-| instructions_per_emulated_second.tobudx-cgb | 137,359,354 | 137,368,987 | 137,369,881 | 137,369,881 |
-| instructions_per_emulated_second.tobudx-dmg | 92,695,040 | 92,699,554 | 92,700,569 | 92,700,569 |
-| instructions_per_emulated_second.ucity-cgb | 144,782,754 | 144,797,551 | 144,797,964 | 144,797,964 |
-| instructions_per_emulated_second.ucity-dmg | 77,920,970 | 77,931,008 | 77,931,234 | 77,931,234 |
+| instructions_per_emulated_second.geometrix-cgb | 172,324,172 | 172,341,192 | 172,345,042 | 172,345,042 |
+| instructions_per_emulated_second.geometrix-dmg | 154,041,168 | 154,054,854 | 154,058,761 | 154,058,761 |
+| instructions_per_emulated_second.tobudx-cgb | 137,359,374 | 137,368,986 | 137,369,877 | 137,369,877 |
+| instructions_per_emulated_second.tobudx-dmg | 92,695,045 | 92,699,548 | 92,700,569 | 92,700,569 |
+| instructions_per_emulated_second.ucity-cgb | 144,782,758 | 144,797,548 | 144,797,964 | 144,797,964 |
+| instructions_per_emulated_second.ucity-dmg | 77,920,970 | 77,931,002 | 77,931,230 | 77,931,230 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
 | size_bytes.desktop | 36,193,576 | 35,729,232 | 35,637,920 | 35,637,920 |
 | size_bytes.wasm | 10,398,157 | 9,846,728 | 9,793,830 | 9,793,830 |
-| speed.geometrix-cgb | 92.9 | 91.4 | 91.4 | 91.4 |
-| speed.geometrix-dmg | 75 | 73.5 | 73.5 | 73.5 |
-| speed.tobudx-cgb | 128.8 | 127.7 | 127.7 | 127.7 |
-| speed.tobudx-dmg | 146.1 | 142.7 | 142.7 | 142.7 |
-| speed.ucity-cgb | 147.5 | 145.9 | 145.9 | 145.9 |
-| speed.ucity-dmg | 251.8 | 250.4 | 250.4 | 250.4 |
+| speed.geometrix-cgb | 68.8 | 68.1 | 68.1 | 68.1 |
+| speed.geometrix-dmg | 54.8 | 52.6 | 52.6 | 52.6 |
+| speed.tobudx-cgb | 96.3 | 95.7 | 95.7 | 95.7 |
+| speed.tobudx-dmg | 105.8 | 106.7 | 106.7 | 106.7 |
+| speed.ucity-cgb | 109.8 | 110.1 | 110.1 | 110.1 |
+| speed.ucity-dmg | 191.1 | 186.4 | 186.4 | 186.4 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
-| advisories | success | | | |
+| advisories | failure | | | |
 | ci | success | | | |
 | eager | success | | | |
 | flatpak | success | | | |
@@ -60,6 +61,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-23 | `2fc6e18` | AMD EPYC 7763 64-Core Processor | 1 failed | 6,793 | 261 | 105.8 | 96.3 | 92,695,045 | 86.2 | 10,398,157 |
 | 2026-11-22 | `2fc6e18` | AMD EPYC 9V74 80-Core Processor | passed | 6,793 | 261 | 146.1 | 128.8 | 92,695,040 | 86.2 | 10,398,157 |
 | 2026-11-21 | `2fc6e18` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 107.6 | 96.7 | 92,695,048 | 86.2 | 10,398,157 |
 | 2026-11-20 | `2fc6e18` | Intel(R) Xeon(R) 6975P-C | passed | 6,793 | 261 | 159.5 | 145.6 | 92,695,030 | 86.2 | 10,398,157 |
@@ -89,4 +91,3 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | 2026-10-27 | `8056d3d` |  | passed | 6,793 | 261 | 109.4 | 98.5 | 92,774,876 | 86.2 | 9,793,625 |
 | 2026-10-26 | `8056d3d` |  | passed | 6,793 | 261 | 206.1 | 188.3 | 92,774,872 | 86.2 | 9,793,625 |
 | 2026-10-25 | `c9a0929` |  | passed | 6,793 | 261 | 107.6 | 95.3 | 92,797,686 | 86.2 | 9,787,498 |
-| 2026-10-24 | `c9a0929` |  | passed | 6,793 | 261 | 107.5 | 95.4 | 92,797,684 | 86.2 | 9,787,498 |

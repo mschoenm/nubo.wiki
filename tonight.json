@@ -2,14 +2,15 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "part": {
     "files": [
-      "xtask/src/install.rs",
-      "xtask/src/install/tests.rs",
-      "xtask/src/libretro.rs"
+      "xtask/src/scene.rs",
+      "xtask/src/scene/script.rs",
+      "xtask/src/scene/sheet.rs",
+      "xtask/src/scene/tests.rs"
     ],
-    "lines": 688,
-    "name": "xtask/src/install + xtask/src/libretro"
+    "lines": 669,
+    "name": "xtask/src/scene"
   }
 }
