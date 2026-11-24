@@ -2,15 +2,15 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "part": {
     "files": [
-      "xtask/src/scene.rs",
-      "xtask/src/scene/script.rs",
-      "xtask/src/scene/sheet.rs",
-      "xtask/src/scene/tests.rs"
+      "crates/nubo-core/src/address_bus/effects.rs",
+      "crates/nubo-core/src/address_bus/hdma.rs",
+      "crates/nubo-core/src/address_bus/huc1.rs",
+      "crates/nubo-core/src/address_bus/io_registers.rs"
     ],
-    "lines": 669,
-    "name": "xtask/src/scene"
+    "lines": 1069,
+    "name": "crates/nubo-core/src/address_bus/effects + crates/nubo-core/src/address_bus/hdma + crates/nubo-core/src/address_bus/huc1 + crates/nubo-core/src/address_bus/io_registers"
   }
 }
