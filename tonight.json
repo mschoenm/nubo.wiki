@@ -2,15 +2,17 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "part": {
     "files": [
-      "crates/nubo-core/src/address_bus/effects.rs",
-      "crates/nubo-core/src/address_bus/hdma.rs",
-      "crates/nubo-core/src/address_bus/huc1.rs",
-      "crates/nubo-core/src/address_bus/io_registers.rs"
+      "crates/nubo-core/src/cpu.rs",
+      "crates/nubo-core/src/cpu/alu.rs",
+      "crates/nubo-core/src/cpu/bitops.rs",
+      "crates/nubo-core/src/cpu/interrupts.rs",
+      "crates/nubo-core/src/cpu/jumps.rs",
+      "crates/nubo-core/src/cpu/loads.rs"
     ],
-    "lines": 1069,
-    "name": "crates/nubo-core/src/address_bus/effects + crates/nubo-core/src/address_bus/hdma + crates/nubo-core/src/address_bus/huc1 + crates/nubo-core/src/address_bus/io_registers"
+    "lines": 1128,
+    "name": "crates/nubo-core/src/cpu.rs + crates/nubo-core/src/cpu/alu + crates/nubo-core/src/cpu/bitops + crates/nubo-core/src/cpu/interrupts + crates/nubo-core/src/cpu/jumps + crates/nubo-core/src/cpu/loads"
   }
 }
