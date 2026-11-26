@@ -2,17 +2,14 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "part": {
     "files": [
-      "crates/nubo-core/src/cpu.rs",
-      "crates/nubo-core/src/cpu/alu.rs",
-      "crates/nubo-core/src/cpu/bitops.rs",
-      "crates/nubo-core/src/cpu/interrupts.rs",
-      "crates/nubo-core/src/cpu/jumps.rs",
-      "crates/nubo-core/src/cpu/loads.rs"
+      "crates/nubo-core/src/model.rs",
+      "crates/nubo-core/src/rom_archive.rs",
+      "crates/nubo-core/src/serial.rs"
     ],
-    "lines": 1128,
-    "name": "crates/nubo-core/src/cpu.rs + crates/nubo-core/src/cpu/alu + crates/nubo-core/src/cpu/bitops + crates/nubo-core/src/cpu/interrupts + crates/nubo-core/src/cpu/jumps + crates/nubo-core/src/cpu/loads"
+    "lines": 752,
+    "name": "crates/nubo-core/src/model + crates/nubo-core/src/rom_archive + crates/nubo-core/src/serial"
   }
 }
