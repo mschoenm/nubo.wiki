@@ -2,14 +2,15 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "part": {
     "files": [
-      "crates/nubo-core/src/model.rs",
-      "crates/nubo-core/src/rom_archive.rs",
-      "crates/nubo-core/src/serial.rs"
+      "crates/nubo-core/src/sgb/tests.rs",
+      "crates/nubo-core/src/test_random.rs",
+      "crates/nubo-core/src/utils.rs",
+      "crates/nubo-download/src/lib.rs"
     ],
-    "lines": 752,
-    "name": "crates/nubo-core/src/model + crates/nubo-core/src/rom_archive + crates/nubo-core/src/serial"
+    "lines": 911,
+    "name": "crates/nubo-core/src/sgb/tests + crates/nubo-core/src/test_random + crates/nubo-core/src/utils + crates/nubo-download"
   }
 }
