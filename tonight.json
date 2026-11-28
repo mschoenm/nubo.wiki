@@ -2,15 +2,14 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "part": {
     "files": [
-      "crates/nubo-core/src/sgb/tests.rs",
-      "crates/nubo-core/src/test_random.rs",
-      "crates/nubo-core/src/utils.rs",
-      "crates/nubo-download/src/lib.rs"
+      "crates/nubo-frontend/src/background.rs",
+      "crates/nubo-frontend/src/battery.rs",
+      "crates/nubo-frontend/src/battery/tests.rs"
     ],
-    "lines": 911,
-    "name": "crates/nubo-core/src/sgb/tests + crates/nubo-core/src/test_random + crates/nubo-core/src/utils + crates/nubo-download"
+    "lines": 785,
+    "name": "crates/nubo-frontend/src/background + crates/nubo-frontend/src/battery"
   }
 }
