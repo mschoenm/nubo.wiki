@@ -1,6 +1,6 @@
 # Nightly metrics
 
-Latest night: 2026-11-28 at commit `2fc6e18` on AMD EPYC 7763 64-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
+Latest night: 2026-11-29 at commit `2fc6e18` on AMD EPYC 9V74 80-Core Processor. Written by the nightly CI; see `docs/NIGHTLY_REVIEW.md` in the repository. Speed is compared only with nights on the same CPU model.
 
 GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published 2026-06-04).
 
@@ -24,24 +24,24 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | efficiency.still_screen.buffers_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
 | efficiency.still_screen.frames_per_second | 0.4 | 0.4 | 0.4 | 0.4 |
 | efficiency.still_screen.wakeups_per_second | 86.2 | 86.2 | 86.2 | 86.2 |
-| instructions_per_emulated_second.geometrix-cgb | 172,324,403 | 172,324,188 | 172,345,034 | 172,345,034 |
-| instructions_per_emulated_second.geometrix-dmg | 154,041,376 | 154,041,167 | 154,058,752 | 154,058,752 |
-| instructions_per_emulated_second.tobudx-cgb | 137,359,573 | 137,359,370 | 137,369,869 | 137,369,869 |
-| instructions_per_emulated_second.tobudx-dmg | 92,695,260 | 92,695,047 | 92,700,560 | 92,700,560 |
-| instructions_per_emulated_second.ucity-cgb | 144,782,966 | 144,782,762 | 144,797,953 | 144,797,953 |
-| instructions_per_emulated_second.ucity-dmg | 77,921,189 | 77,920,984 | 77,931,208 | 77,931,208 |
+| instructions_per_emulated_second.geometrix-cgb | 172,324,399 | 172,324,188 | 172,345,032 | 172,345,032 |
+| instructions_per_emulated_second.geometrix-dmg | 154,041,386 | 154,041,167 | 154,058,746 | 154,058,746 |
+| instructions_per_emulated_second.tobudx-cgb | 137,359,592 | 137,359,370 | 137,369,866 | 137,369,866 |
+| instructions_per_emulated_second.tobudx-dmg | 92,695,255 | 92,695,047 | 92,700,557 | 92,700,557 |
+| instructions_per_emulated_second.ucity-cgb | 144,782,973 | 144,782,762 | 144,797,953 | 144,797,953 |
+| instructions_per_emulated_second.ucity-dmg | 77,921,186 | 77,920,984 | 77,931,206 | 77,931,206 |
 | shootout.leader_passed | 255 | 255 | 255 | 255 |
 | shootout.passed | 261 | 261 | 261 | 261 |
 | shootout.rank | 1 | 1 | 1 | 1 |
 | shootout.total | 264 | 264 | 264 | 264 |
 | size_bytes.desktop | 36,199,928 | 36,193,576 | 35,729,232 | 35,729,232 |
 | size_bytes.wasm | 10,397,346 | 10,398,157 | 9,846,728 | 9,846,728 |
-| speed.geometrix-cgb | 70 | 68.2 | 68.2 | 68.2 |
-| speed.geometrix-dmg | 54.3 | 53 | 53 | 53 |
-| speed.tobudx-cgb | 96.7 | 96.1 | 96.1 | 96.1 |
-| speed.tobudx-dmg | 107.8 | 106.25 | 106.25 | 106.25 |
-| speed.ucity-cgb | 110.3 | 109.95 | 109.95 | 109.95 |
-| speed.ucity-dmg | 190.7 | 188.2 | 188.2 | 188.2 |
+| speed.geometrix-cgb | 94.2 | 92.4 | 92.4 | 92.4 |
+| speed.geometrix-dmg | 73.1 | 73.5 | 73.5 | 73.5 |
+| speed.tobudx-cgb | 129.2 | 127.8 | 127.8 | 127.8 |
+| speed.tobudx-dmg | 144 | 143.3 | 143.3 | 143.3 |
+| speed.ucity-cgb | 147.6 | 146.7 | 146.7 | 146.7 |
+| speed.ucity-dmg | 244.7 | 251.1 | 251.1 | 251.1 |
 | test_roms_passed | 6,793 | 6,793 | 6,793 | 6,793 |
 | test_roms_total | 6,824 | 6,824 | 6,824 | 6,824 |
 | advisories | failure | | | |
@@ -60,6 +60,7 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 
 | Date | Commit | CPU | Tests | Test ROMs passed | Shootout | Speed DMG | Speed CGB | Instructions/s DMG | Wake-ups/s | Wasm size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | `2fc6e18` | AMD EPYC 9V74 80-Core Processor | 1 failed | 6,793 | 261 | 144 | 129.2 | 92,695,255 | 86.2 | 10,397,346 |
 | 2026-11-28 | `2fc6e18` | AMD EPYC 7763 64-Core Processor | 1 failed | 6,793 | 261 | 107.8 | 96.7 | 92,695,260 | 86.2 | 10,397,346 |
 | 2026-11-27 | `2fc6e18` | AMD EPYC 9V74 80-Core Processor | 1 failed | 6,793 | 261 | 143.7 | 129 | 92,695,032 | 86.2 | 10,398,157 |
 | 2026-11-26 | `2fc6e18` | AMD EPYC 9V74 80-Core Processor | 1 failed | 6,793 | 261 | 143.7 | 130 | 92,695,044 | 86.2 | 10,398,157 |
@@ -89,4 +90,3 @@ GB Emulator Shootout: 261 of 264, would rank 1st (leader: DocBoy, 255; published
 | 2026-11-02 | `8b50460` | Intel(R) Xeon(R) 6975P-C | passed | 6,793 | 261 | 155 | 144.5 | 92,698,549 | 86.2 | 9,792,301 |
 | 2026-11-01 | `8b50460` | AMD EPYC 7763 64-Core Processor | passed | 6,793 | 261 | 104.8 | 94.9 | 92,698,576 | 86.2 | 9,792,301 |
 | 2026-10-31 | `8056d3d` |  | passed | 6,793 | 261 | 98.5 | 92.9 | 92,747,177 | 86.2 | 9,793,830 |
-| 2026-10-30 | `8056d3d` |  | passed | 6,793 | 261 | 107.4 | 96 | 92,774,652 | 86.2 | 9,793,830 |
