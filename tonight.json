@@ -2,15 +2,13 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/updates.rs",
-      "crates/nubo-frontend/src/updates/tests.rs",
-      "crates/nubo-frontend/tests/existing_data_folder.rs",
-      "crates/nubo-logo/src/lib.rs"
+      "frontends/nubo/src/views/game.rs",
+      "frontends/nubo/src/views/game/sgb.rs"
     ],
-    "lines": 1022,
-    "name": "crates/nubo-frontend/src/updates + crates/nubo-frontend/tests + crates/nubo-logo"
+    "lines": 928,
+    "name": "frontends/nubo/src/views/game"
   }
 }
