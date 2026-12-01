@@ -2,13 +2,13 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "part": {
     "files": [
-      "frontends/nubo/src/views/game.rs",
-      "frontends/nubo/src/views/game/sgb.rs"
+      "frontends/nubo/src/views/library.rs",
+      "frontends/nubo/src/views/library/tests.rs"
     ],
-    "lines": 928,
-    "name": "frontends/nubo/src/views/game"
+    "lines": 1121,
+    "name": "frontends/nubo/src/views/library"
   }
 }
