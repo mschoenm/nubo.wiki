@@ -2,13 +2,14 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "part": {
     "files": [
-      "frontends/nubo/src/views/library.rs",
-      "frontends/nubo/src/views/library/tests.rs"
+      "tools/nubo-benchmark/src/main.rs",
+      "tools/nubo-benchmark/src/tests.rs",
+      "tools/nubo-headless/src/main.rs"
     ],
-    "lines": 1121,
-    "name": "frontends/nubo/src/views/library"
+    "lines": 884,
+    "name": "tools/nubo-benchmark + tools/nubo-headless"
   }
 }
