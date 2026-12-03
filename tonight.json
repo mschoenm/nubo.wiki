@@ -2,14 +2,13 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "part": {
     "files": [
-      "tools/nubo-benchmark/src/main.rs",
-      "tools/nubo-benchmark/src/tests.rs",
-      "tools/nubo-headless/src/main.rs"
+      "xtask/src/licenses.rs",
+      "xtask/src/macos.rs"
     ],
-    "lines": 884,
-    "name": "tools/nubo-benchmark + tools/nubo-headless"
+    "lines": 655,
+    "name": "xtask/src/licenses + xtask/src/macos"
   }
 }
