@@ -278,11 +278,11 @@
     "xtask/src/scene/tests.rs": "2026-11-23",
     "xtask/src/screenshots.rs": "2026-11-01",
     "xtask/src/screenshots/gnome.rs": "2026-11-19",
-    "xtask/src/screenshots/lists.rs": "2026-10-26",
-    "xtask/src/screenshots/pictures.rs": "2026-10-17",
-    "xtask/src/screenshots/tests.rs": "2026-10-26",
-    "xtask/src/shootout_scoreboard.rs": "2026-10-26",
-    "xtask/src/shootout_scoreboard/tests.rs": "2026-10-26",
+    "xtask/src/screenshots/lists.rs": "2026-12-04",
+    "xtask/src/screenshots/pictures.rs": "2026-12-04",
+    "xtask/src/screenshots/tests.rs": "2026-12-04",
+    "xtask/src/shootout_scoreboard.rs": "2026-12-04",
+    "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
     "xtask/src/windows.rs": "2026-10-24"
   },
   "last_commit": "2fc6e185a126a556ac316a9b224f394d8a72c490"
