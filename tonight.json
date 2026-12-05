@@ -2,16 +2,13 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "part": {
     "files": [
-      "xtask/src/screenshots/lists.rs",
-      "xtask/src/screenshots/pictures.rs",
-      "xtask/src/screenshots/tests.rs",
-      "xtask/src/shootout_scoreboard.rs",
-      "xtask/src/shootout_scoreboard/tests.rs"
+      "crates/nubo-core/src/apu/noise.rs",
+      "crates/nubo-core/src/apu/square.rs"
     ],
-    "lines": 1021,
-    "name": "xtask/src/screenshots/lists + xtask/src/screenshots/pictures + xtask/src/screenshots/tests + xtask/src/shootout_scoreboard"
+    "lines": 1166,
+    "name": "crates/nubo-core/src/apu/noise + crates/nubo-core/src/apu/square"
   }
 }
