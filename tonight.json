@@ -2,13 +2,15 @@
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
   "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "part": {
     "files": [
-      "crates/nubo-core/src/apu/noise.rs",
-      "crates/nubo-core/src/apu/square.rs"
+      "crates/nubo-core/src/apu/wave.rs",
+      "crates/nubo-core/src/bios.rs",
+      "crates/nubo-core/src/clock.rs",
+      "crates/nubo-core/src/controller.rs"
     ],
-    "lines": 1166,
-    "name": "crates/nubo-core/src/apu/noise + crates/nubo-core/src/apu/square"
+    "lines": 796,
+    "name": "crates/nubo-core/src/apu/wave + crates/nubo-core/src/bios + crates/nubo-core/src/clock + crates/nubo-core/src/controller"
   }
 }
