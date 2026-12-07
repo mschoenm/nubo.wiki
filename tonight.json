@@ -1,16 +1,13 @@
 {
   "changed_files": [],
   "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "commit": "2fc6e185a126a556ac316a9b224f394d8a72c490",
-  "date": "2026-12-06",
+  "commit": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e",
+  "date": "2026-12-07",
   "part": {
     "files": [
-      "crates/nubo-core/src/apu/wave.rs",
-      "crates/nubo-core/src/bios.rs",
-      "crates/nubo-core/src/clock.rs",
-      "crates/nubo-core/src/controller.rs"
+      "crates/nubo-core/src/cpu/opcodes.rs"
     ],
-    "lines": 796,
-    "name": "crates/nubo-core/src/apu/wave + crates/nubo-core/src/bios + crates/nubo-core/src/clock + crates/nubo-core/src/controller"
+    "lines": 1209,
+    "name": "crates/nubo-core/src/cpu/opcodes.rs"
   }
 }

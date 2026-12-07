@@ -40,7 +40,7 @@
     "crates/nubo-core/src/cpu/jumps.rs": "2026-11-25",
     "crates/nubo-core/src/cpu/loads.rs": "2026-11-25",
     "crates/nubo-core/src/cpu/microops.rs": "2026-10-26",
-    "crates/nubo-core/src/cpu/opcodes.rs": "2026-10-20",
+    "crates/nubo-core/src/cpu/opcodes.rs": "2026-12-07",
     "crates/nubo-core/src/cpu/opcodes/tests.rs": "2026-10-26",
     "crates/nubo-core/src/cpu/post_boot.rs": "2026-10-29",
     "crates/nubo-core/src/cpu/timers.rs": "2026-10-29",
@@ -285,5 +285,5 @@
     "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
     "xtask/src/windows.rs": "2026-10-24"
   },
-  "last_commit": "2fc6e185a126a556ac316a9b224f394d8a72c490"
+  "last_commit": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e"
 }
