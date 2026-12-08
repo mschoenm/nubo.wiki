@@ -1,13 +1,16 @@
 {
   "changed_files": [],
-  "changes_since": "2fc6e185a126a556ac316a9b224f394d8a72c490",
+  "changes_since": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e",
   "commit": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "part": {
     "files": [
-      "crates/nubo-core/src/cpu/opcodes.rs"
+      "crates/nubo-frontend/src/storage/indexed_db.rs",
+      "crates/nubo-frontend/src/storage/indexed_db/tests.rs",
+      "crates/nubo-frontend/src/storage/local_storage.rs",
+      "crates/nubo-frontend/src/storage/local_storage/tests.rs"
     ],
-    "lines": 1209,
-    "name": "crates/nubo-core/src/cpu/opcodes.rs"
+    "lines": 978,
+    "name": "crates/nubo-frontend/src/storage/indexed_db + crates/nubo-frontend/src/storage/local_storage"
   }
 }
