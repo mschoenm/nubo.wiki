@@ -180,7 +180,7 @@
     "frontends/nubo/src/app/dialogs.rs": "2026-11-03",
     "frontends/nubo/src/app/dialogs/tests.rs": "2026-10-26",
     "frontends/nubo/src/app/library_screen.rs": "2026-11-03",
-    "frontends/nubo/src/app/player_input.rs": "2026-10-20",
+    "frontends/nubo/src/app/player_input.rs": "2026-12-09",
     "frontends/nubo/src/app/playing.rs": "2026-11-01",
     "frontends/nubo/src/app/scenes.rs": "2026-11-19",
     "frontends/nubo/src/app/scenes/tests.rs": "2026-11-18",
