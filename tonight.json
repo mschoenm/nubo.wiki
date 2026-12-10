@@ -1,13 +1,17 @@
 {
-  "changed_files": [],
+  "changed_files": [
+    "crates/nubo-frontend/src/desktop_font.rs",
+    "crates/nubo-frontend/src/library/watcher.rs"
+  ],
   "changes_since": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e",
-  "commit": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e",
-  "date": "2026-12-09",
+  "commit": "48400a287bc7624361c8676791ecd016f44f9816",
+  "date": "2026-12-10",
   "part": {
     "files": [
-      "frontends/nubo/src/app/player_input.rs"
+      "crates/nubo-core/src/gpu/stat.rs",
+      "crates/nubo-core/src/gpu/steady.rs"
     ],
-    "lines": 322,
-    "name": "frontends/nubo/src/app/player_input"
+    "lines": 835,
+    "name": "crates/nubo-core/src/gpu/stat + crates/nubo-core/src/gpu/steady"
   }
 }

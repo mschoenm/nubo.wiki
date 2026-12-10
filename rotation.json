@@ -59,8 +59,8 @@
     "crates/nubo-core/src/gpu/pipeline/plain_pixels.rs": "2026-10-24",
     "crates/nubo-core/src/gpu/pipeline/tests.rs": "2026-10-24",
     "crates/nubo-core/src/gpu/save_state.rs": "2026-11-01",
-    "crates/nubo-core/src/gpu/stat.rs": "2026-10-26",
-    "crates/nubo-core/src/gpu/steady.rs": "2026-10-21",
+    "crates/nubo-core/src/gpu/stat.rs": "2026-12-10",
+    "crates/nubo-core/src/gpu/steady.rs": "2026-12-10",
     "crates/nubo-core/src/gpu/tests.rs": "2026-10-26",
     "crates/nubo-core/src/gpu/tests/random_scenes.rs": "2026-10-26",
     "crates/nubo-core/src/joypad.rs": "2026-11-01",
@@ -86,7 +86,7 @@
     "crates/nubo-frontend/src/cheats/tests.rs": "2026-10-24",
     "crates/nubo-frontend/src/controls.rs": "2026-10-26",
     "crates/nubo-frontend/src/controls/tests.rs": "2026-10-24",
-    "crates/nubo-frontend/src/desktop_font.rs": "2026-11-19",
+    "crates/nubo-frontend/src/desktop_font.rs": "2026-12-10",
     "crates/nubo-frontend/src/desktop_font/tests.rs": "2026-10-22",
     "crates/nubo-frontend/src/gamepads.rs": "2026-10-30",
     "crates/nubo-frontend/src/gamepads/frame.rs": "2026-10-30",
@@ -111,7 +111,7 @@
     "crates/nubo-frontend/src/library/tests.rs": "2026-11-12",
     "crates/nubo-frontend/src/library/title_screens.rs": "2026-10-26",
     "crates/nubo-frontend/src/library/title_screens/tests.rs": "2026-10-26",
-    "crates/nubo-frontend/src/library/watcher.rs": "2026-11-03",
+    "crates/nubo-frontend/src/library/watcher.rs": "2026-12-10",
     "crates/nubo-frontend/src/links.rs": "2026-10-31",
     "crates/nubo-frontend/src/model.rs": "2026-10-31",
     "crates/nubo-frontend/src/model/tests.rs": "2026-10-31",
@@ -285,5 +285,5 @@
     "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
     "xtask/src/windows.rs": "2026-10-24"
   },
-  "last_commit": "50d3e164b1c4b718ea5d87a1ae0a6bf506e5d40e"
+  "last_commit": "48400a287bc7624361c8676791ecd016f44f9816"
 }
