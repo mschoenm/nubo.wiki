@@ -84,10 +84,10 @@
     "crates/nubo-frontend/src/battery/tests.rs": "2026-11-28",
     "crates/nubo-frontend/src/cheats.rs": "2026-10-26",
     "crates/nubo-frontend/src/cheats/tests.rs": "2026-10-24",
-    "crates/nubo-frontend/src/controls.rs": "2026-10-26",
-    "crates/nubo-frontend/src/controls/tests.rs": "2026-10-24",
-    "crates/nubo-frontend/src/desktop_font.rs": "2026-12-10",
-    "crates/nubo-frontend/src/desktop_font/tests.rs": "2026-10-22",
+    "crates/nubo-frontend/src/controls.rs": "2026-12-11",
+    "crates/nubo-frontend/src/controls/tests.rs": "2026-12-11",
+    "crates/nubo-frontend/src/desktop_font.rs": "2026-12-11",
+    "crates/nubo-frontend/src/desktop_font/tests.rs": "2026-12-11",
     "crates/nubo-frontend/src/gamepads.rs": "2026-10-30",
     "crates/nubo-frontend/src/gamepads/frame.rs": "2026-10-30",
     "crates/nubo-frontend/src/gamepads/tests.rs": "2026-10-30",
@@ -285,5 +285,5 @@
     "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
     "xtask/src/windows.rs": "2026-10-24"
   },
-  "last_commit": "48400a287bc7624361c8676791ecd016f44f9816"
+  "last_commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4"
 }
