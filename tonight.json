@@ -2,22 +2,14 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/library/box_art.rs",
-      "crates/nubo-frontend/src/library/box_art/download.rs",
-      "crates/nubo-frontend/src/library/box_art/fetch.rs",
-      "crates/nubo-frontend/src/library/box_art/names.rs",
-      "crates/nubo-frontend/src/library/box_art/names/tests.rs",
-      "crates/nubo-frontend/src/library/box_art/unavailable.rs",
-      "crates/nubo-frontend/src/library/browser_store.rs",
-      "crates/nubo-frontend/src/library/browser_store/tests.rs",
-      "crates/nubo-frontend/src/library/file_store.rs",
-      "crates/nubo-frontend/src/library/jobs.rs",
-      "crates/nubo-frontend/src/library/no_store.rs"
+      "crates/nubo-core/src/address_bus/cheats.rs",
+      "crates/nubo-core/src/address_bus/constants.rs",
+      "crates/nubo-core/src/address_bus/dma.rs"
     ],
-    "lines": 1185,
-    "name": "crates/nubo-frontend/src/library/box_art + crates/nubo-frontend/src/library/browser_store + crates/nubo-frontend/src/library/file_store + crates/nubo-frontend/src/library/jobs + crates/nubo-frontend/src/library/no_store"
+    "lines": 1120,
+    "name": "crates/nubo-core/src/address_bus/cheats + crates/nubo-core/src/address_bus/constants + crates/nubo-core/src/address_bus/dma"
   }
 }
