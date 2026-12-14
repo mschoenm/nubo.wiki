@@ -2,14 +2,13 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "part": {
     "files": [
-      "crates/nubo-core/src/address_bus/cheats.rs",
-      "crates/nubo-core/src/address_bus/constants.rs",
-      "crates/nubo-core/src/address_bus/dma.rs"
+      "crates/nubo-core/src/address_bus/mbc1.rs",
+      "crates/nubo-core/src/address_bus/mbc2.rs"
     ],
-    "lines": 1120,
-    "name": "crates/nubo-core/src/address_bus/cheats + crates/nubo-core/src/address_bus/constants + crates/nubo-core/src/address_bus/dma"
+    "lines": 506,
+    "name": "crates/nubo-core/src/address_bus/mbc1 + crates/nubo-core/src/address_bus/mbc2"
   }
 }
