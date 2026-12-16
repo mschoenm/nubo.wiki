@@ -48,7 +48,7 @@
     "crates/nubo-core/src/emulator/save_state.rs": "2026-11-01",
     "crates/nubo-core/src/emulator/tests.rs": "2026-10-26",
     "crates/nubo-core/src/emulator/tests/damaged_save_states.rs": "2026-11-01",
-    "crates/nubo-core/src/error.rs": "2026-10-24",
+    "crates/nubo-core/src/error.rs": "2026-12-16",
     "crates/nubo-core/src/gpu.rs": "2026-11-01",
     "crates/nubo-core/src/gpu/access.rs": "2026-10-26",
     "crates/nubo-core/src/gpu/constants.rs": "2026-10-26",

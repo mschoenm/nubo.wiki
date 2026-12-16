@@ -2,13 +2,12 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "part": {
     "files": [
-      "crates/nubo-core/src/apu/sweep.rs",
-      "crates/nubo-core/src/apu/tests.rs"
+      "crates/nubo-core/src/error.rs"
     ],
-    "lines": 1189,
-    "name": "crates/nubo-core/src/apu/sweep + crates/nubo-core/src/apu/tests"
+    "lines": 169,
+    "name": "crates/nubo-core/src/error"
   }
 }
