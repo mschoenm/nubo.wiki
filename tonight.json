@@ -2,12 +2,12 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "part": {
     "files": [
-      "crates/nubo-core/src/error.rs"
+      "crates/nubo-core/src/gpu/pipeline/plain_pixels.rs"
     ],
-    "lines": 169,
-    "name": "crates/nubo-core/src/error"
+    "lines": 824,
+    "name": "crates/nubo-core/src/gpu/pipeline/plain_pixels"
   }
 }

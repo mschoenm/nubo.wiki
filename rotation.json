@@ -56,7 +56,7 @@
     "crates/nubo-core/src/gpu/oam_bug.rs": "2026-10-26",
     "crates/nubo-core/src/gpu/palettes.rs": "2026-11-01",
     "crates/nubo-core/src/gpu/pipeline.rs": "2026-11-01",
-    "crates/nubo-core/src/gpu/pipeline/plain_pixels.rs": "2026-10-24",
+    "crates/nubo-core/src/gpu/pipeline/plain_pixels.rs": "2026-12-17",
     "crates/nubo-core/src/gpu/pipeline/tests.rs": "2026-10-24",
     "crates/nubo-core/src/gpu/save_state.rs": "2026-11-01",
     "crates/nubo-core/src/gpu/stat.rs": "2026-12-10",
