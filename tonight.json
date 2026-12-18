@@ -2,12 +2,13 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "part": {
     "files": [
-      "crates/nubo-core/src/gpu/pipeline/plain_pixels.rs"
+      "crates/nubo-core/src/gpu/pipeline/tests.rs",
+      "crates/nubo-core/src/gpu/save_state.rs"
     ],
-    "lines": 824,
-    "name": "crates/nubo-core/src/gpu/pipeline/plain_pixels"
+    "lines": 1012,
+    "name": "crates/nubo-core/src/gpu/pipeline/tests + crates/nubo-core/src/gpu/save_state"
   }
 }
