@@ -2,13 +2,17 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/cheats.rs",
-      "crates/nubo-frontend/src/cheats/tests.rs"
+      "crates/nubo-frontend/src/save_states.rs",
+      "crates/nubo-frontend/src/save_states/browser_store.rs",
+      "crates/nubo-frontend/src/save_states/browser_store/tests.rs",
+      "crates/nubo-frontend/src/save_states/file_store.rs",
+      "crates/nubo-frontend/src/save_states/no_store.rs",
+      "crates/nubo-frontend/src/save_states/tests.rs"
     ],
-    "lines": 458,
-    "name": "crates/nubo-frontend/src/cheats"
+    "lines": 1088,
+    "name": "crates/nubo-frontend/src/save_states"
   }
 }
