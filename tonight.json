@@ -2,14 +2,13 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "part": {
     "files": [
-      "crates/nubo-frontend/src/session/sound_card.rs",
-      "crates/nubo-frontend/src/session/sound_card/tests.rs",
-      "crates/nubo-frontend/src/session/tests.rs"
+      "frontends/nubo/build.rs",
+      "frontends/nubo/src/app.rs"
     ],
-    "lines": 943,
-    "name": "crates/nubo-frontend/src/session/sound_card + crates/nubo-frontend/src/session/tests"
+    "lines": 945,
+    "name": "frontends/nubo/build + frontends/nubo/src/app.rs"
   }
 }
