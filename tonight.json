@@ -2,13 +2,13 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "part": {
     "files": [
-      "frontends/nubo/build.rs",
-      "frontends/nubo/src/app.rs"
+      "tools/nubo-json-test-runner/src/download.rs",
+      "tools/nubo-json-test-runner/src/main.rs"
     ],
-    "lines": 945,
-    "name": "frontends/nubo/build + frontends/nubo/src/app.rs"
+    "lines": 436,
+    "name": "tools/nubo-json-test-runner"
   }
 }
