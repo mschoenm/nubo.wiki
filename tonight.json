@@ -2,13 +2,14 @@
   "changed_files": [],
   "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
   "commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "part": {
     "files": [
-      "tools/nubo-json-test-runner/src/download.rs",
-      "tools/nubo-json-test-runner/src/main.rs"
+      "xtask/src/metrics.rs",
+      "xtask/src/metrics/tests.rs",
+      "xtask/src/release.rs"
     ],
-    "lines": 436,
-    "name": "tools/nubo-json-test-runner"
+    "lines": 1032,
+    "name": "xtask/src/metrics + xtask/src/release"
   }
 }
