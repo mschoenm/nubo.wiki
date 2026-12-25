@@ -138,7 +138,7 @@
     "crates/nubo-frontend/src/session/game/tests.rs": "2026-11-16",
     "crates/nubo-frontend/src/session/history.rs": "2026-11-16",
     "crates/nubo-frontend/src/session/history/tests.rs": "2026-11-16",
-    "crates/nubo-frontend/src/session/pacing.rs": "2026-11-03",
+    "crates/nubo-frontend/src/session/pacing.rs": "2026-12-25",
     "crates/nubo-frontend/src/session/pacing/tests.rs": "2026-11-01",
     "crates/nubo-frontend/src/session/screen_refresh.rs": "2026-11-12",
     "crates/nubo-frontend/src/session/screen_refresh/refresh_clock.rs": "2026-11-03",
@@ -283,7 +283,7 @@
     "xtask/src/screenshots/tests.rs": "2026-12-04",
     "xtask/src/shootout_scoreboard.rs": "2026-12-04",
     "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
-    "xtask/src/windows.rs": "2026-10-24"
+    "xtask/src/windows.rs": "2026-12-25"
   },
-  "last_commit": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4"
+  "last_commit": "c47f0ef521756369e812a844ec2e7d87b55f3ef9"
 }
