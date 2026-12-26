@@ -1,15 +1,22 @@
 {
   "changed_files": [
-    "crates/nubo-frontend/src/session/pacing.rs"
+    "crates/nubo-download/src/lib.rs",
+    "xtask/src/windows.rs"
   ],
-  "changes_since": "208abe86b3dd45e47caa4a0cb8db5c48bfc089d4",
-  "commit": "c47f0ef521756369e812a844ec2e7d87b55f3ef9",
-  "date": "2026-12-25",
+  "changes_since": "c47f0ef521756369e812a844ec2e7d87b55f3ef9",
+  "commit": "d5aeb64b4eeb2b017453fbc09af17d29343d7376",
+  "date": "2026-12-26",
   "part": {
     "files": [
-      "xtask/src/windows.rs"
+      "frontends/nubo/src/ticks.rs",
+      "frontends/nubo/src/ui.rs",
+      "frontends/nubo/src/ui/icons.rs",
+      "frontends/nubo/src/ui/logo.rs",
+      "frontends/nubo/src/ui/pictures.rs",
+      "frontends/nubo/src/ui/tallest.rs",
+      "frontends/nubo/src/ui/theme.rs"
     ],
-    "lines": 359,
-    "name": "xtask/src/windows"
+    "lines": 1035,
+    "name": "frontends/nubo/src/ticks + frontends/nubo/src/ui.rs + frontends/nubo/src/ui/icons + frontends/nubo/src/ui/logo + frontends/nubo/src/ui/pictures + frontends/nubo/src/ui/tallest + frontends/nubo/src/ui/theme"
   }
 }

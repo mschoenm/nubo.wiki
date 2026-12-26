@@ -78,7 +78,7 @@
     "crates/nubo-core/src/sgb/tests.rs": "2026-11-27",
     "crates/nubo-core/src/test_random.rs": "2026-11-27",
     "crates/nubo-core/src/utils.rs": "2026-11-27",
-    "crates/nubo-download/src/lib.rs": "2026-11-27",
+    "crates/nubo-download/src/lib.rs": "2026-12-26",
     "crates/nubo-frontend/src/background.rs": "2026-11-28",
     "crates/nubo-frontend/src/battery.rs": "2026-11-28",
     "crates/nubo-frontend/src/battery/tests.rs": "2026-11-28",
@@ -208,13 +208,13 @@
     "frontends/nubo/src/settings/tests.rs": "2026-11-08",
     "frontends/nubo/src/subscriptions.rs": "2026-11-08",
     "frontends/nubo/src/tests.rs": "2026-11-08",
-    "frontends/nubo/src/ticks.rs": "2026-10-25",
-    "frontends/nubo/src/ui.rs": "2026-10-25",
-    "frontends/nubo/src/ui/icons.rs": "2026-10-25",
-    "frontends/nubo/src/ui/logo.rs": "2026-10-25",
-    "frontends/nubo/src/ui/pictures.rs": "2026-10-25",
-    "frontends/nubo/src/ui/tallest.rs": "2026-10-25",
-    "frontends/nubo/src/ui/theme.rs": "2026-10-26",
+    "frontends/nubo/src/ticks.rs": "2026-12-26",
+    "frontends/nubo/src/ui.rs": "2026-12-26",
+    "frontends/nubo/src/ui/icons.rs": "2026-12-26",
+    "frontends/nubo/src/ui/logo.rs": "2026-12-26",
+    "frontends/nubo/src/ui/pictures.rs": "2026-12-26",
+    "frontends/nubo/src/ui/tallest.rs": "2026-12-26",
+    "frontends/nubo/src/ui/theme.rs": "2026-12-26",
     "frontends/nubo/src/ui/toasts.rs": "2026-11-19",
     "frontends/nubo/src/ui/toasts/tests.rs": "2026-11-19",
     "frontends/nubo/src/ui/widgets.rs": "2026-11-19",
@@ -283,7 +283,7 @@
     "xtask/src/screenshots/tests.rs": "2026-12-04",
     "xtask/src/shootout_scoreboard.rs": "2026-12-04",
     "xtask/src/shootout_scoreboard/tests.rs": "2026-12-04",
-    "xtask/src/windows.rs": "2026-12-25"
+    "xtask/src/windows.rs": "2026-12-26"
   },
-  "last_commit": "c47f0ef521756369e812a844ec2e7d87b55f3ef9"
+  "last_commit": "d5aeb64b4eeb2b017453fbc09af17d29343d7376"
 }
